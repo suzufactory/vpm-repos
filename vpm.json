@@ -6,6 +6,18 @@
   "packages": {
     "com.suzufactory.hikari": {
       "versions": {
+        "2.10.1": {
+          "name": "com.suzufactory.hikari",
+          "displayName": "Hikari",
+          "version": "2.10.1",
+          "unity": "2022.3",
+          "author": {
+            "name": "SuzuFactory",
+            "url": "https://suzufactory.com"
+          },
+          "url": "https://github.com/suzufactory/vpm-repos/releases/download/hikari-2.10.1/com.suzufactory.hikari.zip",
+          "zipSHA256": "9bf8257a3e85b51a124f226215f8d6f6f1c6a78883dc674e892002260d0fd16f"
+        },
         "2.8.2": {
           "name": "com.suzufactory.hikari",
           "displayName": "Hikari",
